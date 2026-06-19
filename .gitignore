@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pth          # PyTorch model weights (often too large)
+*.h5           # Keras weights
+brain_tumor_resnet50_finetune.h5
+brain_tumor_resnet50.h5
+# Data & environments
+data/
+datasets/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/

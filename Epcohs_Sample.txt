@@ -1,0 +1,19 @@
+
+Epoch 10/15
+143/143 [==============================] - 75s 525ms/step - loss: 0.0295 - accuracy: 0.9899 - val_loss: 0.3324 - val_accuracy: 0.9255
+Epoch 11/15
+143/143 [==============================] - 119s 837ms/step - loss: 0.0384 - accuracy: 0.9860 - val_oss: 0.3324 - val_accuracy: 0.9255
+Epoch 11/15
+143/143 [==============================] - 119s 837ms/step - loss: 0.0384 - accuracy: 0.9860 - val_Epoch 11/15
+143/143 [==============================] - 119s 837ms/step - loss: 0.0384 - accuracy: 0.9860 - val_loss: 0.2062 - val_accuracy: 0.9457
+143/143 [==============================] - 119s 837ms/step - loss: 0.0384 - accuracy: 0.9860 - val_loss: 0.2062 - val_accuracy: 0.9457
+loss: 0.2062 - val_accuracy: 0.9457
+Epoch 12/15
+143/143 [==============================] - 102s 713ms/step - loss: 0.0360 - accuracy: 0.9877 - val_loss: 0.3612 - val_accuracy: 0.9159
+loss: 0.3612 - val_accuracy: 0.9159
+Epoch 13/15
+143/143 [==============================] - 87s 605ms/step - loss: 0.0244 - accuracy: 0.9937 - val_loss: 0.2616 - val_accuracy: 0.9360
+Epoch 14/15
+143/143 [==============================] - 100s 702ms/step - loss: 0.0295 - accuracy: 0.9904 - val_loss: 0.3376 - val_accuracy: 0.9185
+Epoch 15/15
+143/143 [==============================] - 63s 440ms/step - loss: 0.0198 - accuracy: 0.9945 - val_loss: 0.2558 - val_accuracy: 0.9360
